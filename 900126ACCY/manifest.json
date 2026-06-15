@@ -1,0 +1,23 @@
+{
+  "course": "900126ACCY",
+  "courseId": "57979",
+  "sourceUrl": "https://canvas.uva.nl/courses/57979",
+  "exportDate": "2026-06-15T10:02:15.594Z",
+  "extensionVersion": "2.9.2",
+  "counts": {
+    "files": 214,
+    "pages": 3,
+    "assignments": 7,
+    "announcements": 2,
+    "discussions": 0,
+    "discussionReplies": 0,
+    "studentSubmissions": 2,
+    "gradebookStudents": 0,
+    "quizzes": 1,
+    "modules": 9,
+    "extractedFiles": 2,
+    "skippedIncremental": 0,
+    "skippedFilters": 0,
+    "total": 237
+  }
+}
